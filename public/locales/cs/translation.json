@@ -85,6 +85,24 @@
 	},
 
 	"Training": {
-		"Hello, there is nothing here yet!": "Zdravíčko, zatím tu nic není!"
+		"Hello, there is nothing here yet!": "Zdravíčko, zatím tu nic není!",
+		"Users": "Uzivatele",
+		"Username": "Uzivatelske jmeno",
+		"Email": "E-mail",
+		"Address": "Adresa",
+		"Created": "Vytvoreno",
+		"Last sign in": "Posledni prihlaseni",
+		"Detail": "Detail",
+		"Open detail": "Otevrit detail",
+		"User detail": "Detail uzivatele",
+		"Loading detail": "Nacitam detail",
+		"ID": "ID",
+		"Phone number": "Telefonni cislo",
+		"IP address": "IP adresa",
+		"MAC address": "MAC adresa",
+		"Identity": "Identita",
+		"Contact": "Kontakt",
+		"Access": "Pristup",
+		"Additional information": "Dalsi informace"
 	}
 }

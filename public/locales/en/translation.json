@@ -85,6 +85,24 @@
 	},
 
 	"Training": {
-		"Hello, there is nothing here yet!": "Hello, there is nothing here yet!"
+		"Hello, there is nothing here yet!": "Hello, there is nothing here yet!",
+		"Users": "Users",
+		"Username": "Username",
+		"Email": "Email",
+		"Address": "Address",
+		"Created": "Created",
+		"Last sign in": "Last sign in",
+		"Detail": "Detail",
+		"Open detail": "Open detail",
+		"User detail": "User detail",
+		"Loading detail": "Loading detail",
+		"ID": "ID",
+		"Phone number": "Phone number",
+		"IP address": "IP address",
+		"MAC address": "MAC address",
+		"Identity": "Identity",
+		"Contact": "Contact",
+		"Access": "Access",
+		"Additional information": "Additional information"
 	}
 }
