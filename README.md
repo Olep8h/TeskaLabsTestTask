@@ -54,6 +54,18 @@ This task has 3 parts to be extended/implemented - Table, Detail and your custom
 - The screen should use any free API data source (or you can connect it to your backend, if you dare to).
 - Use components of your choice and design the screen as you wish (you can install any library/framework which you are used to use).
 
+### Implemented custom screen: Weather
+
+- Route: `#/weather`
+- Sidebar item: **Weather**
+- Data source: Open-Meteo forecast API (`https://api.open-meteo.com/v1/forecast`)
+- UI and Libraries:
+  - shadcn/ui ready-made components added via CLI (Button, Card, Input, Table, Alert, Skeleton) in `src/components/ui/`
+  - Tailwind CSS (required by shadcn/ui)
+  - TanStack Query (API fetching and caching)
+  - TanStack Table (table logic)
+- States covered: loading, empty, and error
+
 ### Plus points
 
 - Add translations to the Table header and Detail card.

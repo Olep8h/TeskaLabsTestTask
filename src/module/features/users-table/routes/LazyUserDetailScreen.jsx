@@ -2,9 +2,9 @@ import React, { Suspense, lazy } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Container, Spinner } from 'reactstrap';
 
-const DetailScreen = lazy(async () => {
-	const module = await import('./DetailScreen.jsx');
-	return { default: module.DetailScreen };
+const UserDetailScreen = lazy(async () => {
+	const module = await import('./UserDetailScreen.jsx');
+	return { default: module.UserDetailScreen };
 });
 
 function DetailFallback() {
@@ -18,10 +18,10 @@ function DetailFallback() {
 	);
 }
 
-export function LazyDetailScreen() {
+export function LazyUserDetailScreen() {
 	return (
 		<Suspense fallback={<DetailFallback />}>
-			<DetailScreen />
+			<UserDetailScreen />
 		</Suspense>
 	);
 }

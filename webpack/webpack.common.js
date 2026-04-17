@@ -53,6 +53,9 @@ module.exports = {
 
 	// Remove this when above will be placed in a dedicated repositories
 	resolve: {
+		alias: {
+			'@': path.resolve(CWD, 'src'),
+		},
 		modules: [path.resolve(CWD, 'node_modules'), 'node_modules'],
 	}
 };

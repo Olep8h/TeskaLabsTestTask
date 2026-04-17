@@ -1,19 +1,25 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Dependencies
+node_modules/
 
-# dependencies
-node_modules
+# Build output
+build/
+dist/
 
-# production
-build
-dist
+# Tooling caches
+.cache/
+.parcel-cache/
 
-# misc
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# OS files
 .DS_Store
 
+# Logs
 npm-debug.log*
-yarn.lock
 yarn-error.log
 yarn-debug.log*
-pnpm-lock.yaml
 pnpm-error.log
 pnpm-debug.log

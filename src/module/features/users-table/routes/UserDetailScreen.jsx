@@ -3,12 +3,12 @@ import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router';
 import { Alert, Button, Col, Container, Row, Spinner } from 'reactstrap';
 
-import { fetchDetailData, isCanceledRequest } from '../api/data.js';
+import { fetchDetailData, isCanceledRequest } from '../api/usersData.js';
 import { DetailSectionCard } from '../components/detail/DetailSectionCard.jsx';
-import { SECTION_CONFIG } from './detail/constants/sectionConfig.js';
-import { createFieldRow } from './detail/helpers/createFieldRow.js';
+import { SECTION_CONFIG } from '../detail/constants/sectionConfig.js';
+import { createFieldRow } from '../detail/helpers/createFieldRow.js';
 
-export function DetailScreen() {
+export function UserDetailScreen() {
 	const { t } = useTranslation();
 	const { id } = useParams();
 	const [isPending, startTransition] = useTransition();

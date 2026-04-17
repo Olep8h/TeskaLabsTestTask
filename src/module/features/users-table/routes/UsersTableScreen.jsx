@@ -4,11 +4,11 @@ import { Container } from 'reactstrap';
 
 import { DataTableCard2, DataTableFilter2 } from 'asab_webui_components';
 
-import { fetchTableData, isCanceledRequest } from '../api/data.js';
+import { fetchTableData, isCanceledRequest } from '../api/usersData.js';
 import { createTableColumns } from '../components/table/columns.jsx';
-import { SEARCH_DEBOUNCE_MS } from './table/constants.js';
+import { SEARCH_DEBOUNCE_MS } from '../constants/table.js';
 
-export function TableScreen() {
+export function UsersTableScreen() {
 	const { t } = useTranslation();
 	const activeRequestRef = useRef(null);
 	const debouncedLoaderRef = useRef({
@@ -90,7 +90,7 @@ export function TableScreen() {
 					<div className='d-flex flex-wrap w-100 align-items-center gap-2'>
 						<div className='fw-semibold d-inline-flex align-items-center gap-2 me-auto'>
 							<i className='bi bi-table' />
-							<span>{t('Training|Users')}</span>
+							<span>{t('Training|Users table')}</span>
 						</div>
 						<div className='ms-auto' style={{ minWidth: 260 }}>
 							<DataTableFilter2 />

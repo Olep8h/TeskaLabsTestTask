@@ -2,14 +2,31 @@
 	"i18n": {
 		"language": {
 			"en": "English",
+		"Weather table": "Tabulka pocasi",
 			"cs": "Česky"
 		},
 		"Language": "Jazyk"
 	},
 
 	"AboutCard": {
+		"Previous": "Predchozi",
+		"Next": "Dalsi",
+		"Weather resolving location": "Vyhledavam lokalitu...",
+		"Weather table updating": "Aktualizuji tabulku pocasi...",
 		"About": "O Aplikaci",
 		"Website": "Webová stránka",
+		"Weather request timeout": "Pozadavek na pocasi vyprsel. Zkuste to znovu.",
+		"Weather service unavailable": "Sluzba pocasi je docasne nedostupna.",
+		"Weather validation location or coordinates required": "Zadejte lokalitu nebo obe souradnice.",
+		"Weather validation location too short": "Lokalita musi mit alespon 2 znaky.",
+		"Weather validation location not found": "Lokalitu se nepodarilo najit. Zkontrolujte zadani.",
+		"Weather validation latitude invalid": "Zemepisna sirka musi byt platne cislo.",
+		"Weather validation longitude invalid": "Zemepisna delka musi byt platne cislo.",
+		"Weather validation latitude missing": "Pri zadani souradnic je zemepisna sirka povinna.",
+		"Weather validation longitude missing": "Pri zadani souradnic je zemepisna delka povinna.",
+		"Weather validation latitude range": "Zemepisna sirka musi byt v rozsahu -90 az 90.",
+		"Weather validation longitude range": "Zemepisna delka musi byt v rozsahu -180 az 180.",
+		"Weather validation coordinates invalid": "Souradnice nejsou platne. Zkontrolujte zemepisnou sirku a delku.",
 		"Vendor": "Výrobce"
 	},
 
@@ -17,6 +34,7 @@
 		"Service URL is undefined, please check service paths passed to axios": "URL servicy není definována, prosím zkontrolujte nastavení cest servis předávaných axiosu",
 		"WebSocket URL is undefined, please check service and subpath passed to WebSocket": "WebSocket URL není definována, prosím zkontrolujte nastavení servis a dílčích cest předávaných WebSocketu",
 		"Advanced mode enabled": "Pokročilý režim aktivován",
+		"Users table": "Tabulka uzivatelu",
 		"Advanced mode disabled": "Pokročilý režim deaktivován",
 		"Fullscreen mode turned on. To turn it off, press CTRL + SHIFT + F.": "Zapnut režim celé obrazovky. Režim vypnete stisknutím kombinace kláves CTRL + SHIFT + F.",
 		"Fullscreen mode turned off": "Vypnut režim celé obrazovky"
@@ -86,6 +104,21 @@
 
 	"Training": {
 		"Hello, there is nothing here yet!": "Zdravíčko, zatím tu nic není!",
+		"Weather": "Pocasi",
+		"Weather subtitle": "Hodinova predpoved z Open-Meteo",
+		"Loading weather": "Nacitam pocasi",
+		"Location": "Lokalita",
+		"Latitude": "Zemepisna sirka",
+		"Longitude": "Zemepisna delka",
+		"Load weather": "Nacist pocasi",
+		"Unknown location": "Neznama lokalita",
+		"Weather load failed": "Pocasi se nepodarilo nacist.",
+		"No weather data": "Pro zvolene souradnice nejsou k dispozici zadna data.",
+		"Weather location": "Lokalita",
+		"Date and time": "Datum/cas",
+		"Temperature": "Teplota",
+		"Wind speed": "Rychlost vetru",
+		"Weather code": "Kod pocasi",
 		"Users": "Uzivatele",
 		"Username": "Uzivatelske jmeno",
 		"Email": "E-mail",
